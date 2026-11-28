@@ -36,7 +36,7 @@ import {
 } from "../process/OwnedLease.js";
 import {
   DEFAULT_GHIDRA_CHECKPOINT_SAVE_WAIT,
-  GHIDRA_CHECKPOINT_SAVE_POLL_MS,
+  MINIMUM_GHIDRA_CHECKPOINT_SAVE_WAIT_MS,
   ghidraCheckpointSaveWaitFacts,
   type GhidraCheckpointSaveWait,
 } from "../config/ghidraCheckpointSaveWait.js";
@@ -569,9 +569,9 @@ export class GhidraCheckpoint {
             this.saveWait,
           );
       }
-      await delay(GHIDRA_CHECKPOINT_SAVE_POLL_MS, undefined, { signal }).catch(
-        () => undefined,
-      );
+      await delay(MINIMUM_GHIDRA_CHECKPOINT_SAVE_WAIT_MS, undefined, {
+        signal,
+      }).catch(() => undefined);
       // The poll callback can run after the wait when the event loop stalls.
       // Contention already observed for this poll used the whole wait, so
       // do not probe again. A holder becomes the busy refusal. A handoff
