@@ -1,0 +1,6 @@
+@media(min-width:651px){.sidebar{width:53px}.nav-item{padding:0 3px}.brand{padding:0 2px}.expanded .sidebar{width:184px}.expanded .nav-item{padding:0 8px}}
+@media(max-width:650px){.hero h2{width:150px;padding-top:4px;margin-left:-9px}}
+.nav-icon img{display:block;width:18px;height:18px;object-fit:contain;opacity:.8}
+@media(max-width:650px){.hero h2{margin-left:-12px}.mode{margin-left:-62px}}
+.tabs button span{display:inline-flex;vertical-align:middle}.tabs button span img{width:13px;height:13px}.kind-rail button img{width:18px;height:18px;object-fit:contain}.login-panel .or{margin-top:37px}
+.hero{position:relative}.hero:before{content:'';position:absolute;inset:20px 8% 0;background-image:radial-gradient(#8c79bd55 .6px,transparent .7px);background-size:8px 8px;mask-image:radial-gradient(ellipse at center,#000 10%,transparent 72%);pointer-events:none}.hero>*{position:relative}
