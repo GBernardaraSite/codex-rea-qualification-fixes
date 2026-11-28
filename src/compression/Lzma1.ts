@@ -14,7 +14,7 @@
  */
 
 /** Properties byte plus the little-endian dictionary size. */
-export const LZMA1_PROPERTIES_BYTES = 5;
+const LZMA1_PROPERTIES_BYTES = 5;
 /** LZMA-Alone (`.lzma`, EDK II `LZMA_HEADER_SIZE`): properties plus a u64 size. */
 export const LZMA1_ALONE_HEADER_BYTES = LZMA1_PROPERTIES_BYTES + 8;
 /** An LZMA-Alone size of all ones declares an unknown size and an end marker. */

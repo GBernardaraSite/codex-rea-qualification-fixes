@@ -10,6 +10,7 @@
     "src/mcpDoctor.ts",
     "src/composition/javascriptAnalysisWorkerProcess.ts",
     "src/composition/webBundleAnalysisWorkerProcess.ts",
+    "src/compression/Lzma1.ts",
     "src/contracts/errorSchemas.ts",
     "scripts/read-authored-skill-manifest.mjs",
     "scripts/verify/fridaBindingsCompatibility.ts",
@@ -33,6 +34,9 @@
     "webpack"
   ],
   "ignoreExportsUsedInFile": true,
+  "ignoreIssues": {
+    "src/domain/apple/image4.ts": ["duplicates"]
+  },
   "rules": {
     "files": "error",
     "dependencies": "error",
